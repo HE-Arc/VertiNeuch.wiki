@@ -1,4 +1,23 @@
 Welcome to the VertiNeuch wiki!
+# Fonctionnalités
+Chaque type d'utilisateur peut faire ce que ceux au dessus peuvent.
+
+# user non-connecté
+* voir les cours
+* rechercher un cours
+* voir les détails d'un cours
+
+# user connecté
+* s'inscrire a un cours
+* gérer son compte
+
+# prof
+* CRUD sur ses cours
+
+# admin
+* passer un compte standard en prof
+
+
 # Modeles
 ## User
 * nom
@@ -6,18 +25,22 @@ Welcome to the VertiNeuch wiki!
 * email
 * password
 * profile_picture
+* status (0 standard, 1 prof, 2 admin)
 
-## Sample
-* titre
-* fichier
-* duree
-* taille_fichier
-* date_upload
-
-## Tag
+## Cours
 * nom
+* description
+* niveau
+* lieu
+* duree
+* tarif
+* max participants
+
+## Date
+* datetime
 
 ## Relations
-* un sample a un auteur
-* 0,n samples ont 0,n tags
-* 0,n users likes 0,n samples (avec un timestamp)
+* un utilisateur participe a 0,n cours
+* un cours a 1,n prof
+* une date appartient a un cours
+* un cours a 1,n date
